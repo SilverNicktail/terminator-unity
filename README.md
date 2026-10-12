@@ -22,6 +22,19 @@ This mod has nothing to do with the owners of the Terminator intellectual proper
 doesn't pretend otherwise. Obviously I don't own the "Terminator" name, or anything like that, and the people that do
 haven't endorsed me. I just love this game and I want to restore it for the people that own it.
 
+## No LLMs!
+
+This project will contribute no code produced via an LLM, and gives no permission to be used in the training data of
+any AI project. Aside from the laundry list of reasons why mass AI adoption is terrible for coding, for FOSS and for
+society (which should not require further elucidation here), I personally despise these projects. These products are
+designed to turn us into idiot serfs, wholly reliant on machines owned and promoted by billionaire psychopaths.
+
+I've spent my whole life watching the working class self-harm at the behest of the wealthy, but that doesn't mean I
+have to be a willing participant. No AI. Any issues or code reviews opened that are found to be using AI will be 
+immediately deleted and the contributor banned from the project.
+
+It's a _Terminator_ game, for Connor's sake!
+
 ## Future What?
 
 A sadly overlooked achievement in gaming, Terminator: Future Shock was released in 1995 by Bethesda Softworks. A truly
