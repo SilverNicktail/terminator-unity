@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=XnGine Colour Palette
+Comment=Colour Palette files for Bethesda's 1995 XnGine game engine. 
+Type=Service
+ServiceTypes=KPluginInfo
+X-KDE-PluginInfo-Name=xngine-palette
+X-KDE-PluginInfo-Version=0.1.0
+X-KDE-PluginInfo-Category=structure/js
+X-KDE-PluginInfo-Author=Silver Nicktail
+X-KDE-PluginInfo-Website=https://github.com/SilverNicktail/terminator-unity
